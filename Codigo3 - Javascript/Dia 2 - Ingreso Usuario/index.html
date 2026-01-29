@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>Ingreso de usuarios</title>
+
+</head>
+
+<body>
+
+    <p>Ingresa tu nombre</p>
+
+    <input type="text" id="nombreDeUsuario"> <!-- Campo de entrada para el nombre de usuario -->
+
+    <button onclick="saludarUsuario()">Saludar</button> <!-- Botón que llama a la función saludarUsuario al hacer clic -->
+
+    <script>
+        function saludarUsuario(){
+            alert("hola " + document.getElementById("nombreDeUsuario").value)
+        }
+    </script>
+
+
+</body>
+
+
+</html>

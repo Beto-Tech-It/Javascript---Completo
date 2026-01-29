@@ -1,0 +1,10 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: coral;
+    color:rgb(73, 226, 43)
+}
+
+p{
+    color: blue;
+    border-color: blueviolet;
+}

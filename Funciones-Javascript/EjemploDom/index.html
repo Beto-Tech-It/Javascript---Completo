@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>ejemplo dom</title>
+
+    <link rel="stylesheet" href="ejemplo.css">
+
+</head>
+<body>
+
+    <h1>Ejemplo practico DOM</h1>
+
+    <p id="textoCambiado">Mi texto es : Beto Palomino Ayllon</p>
+
+    <button onclick = "cambiarTexto()">Cambiar</button>
+
+    <script>
+        function cambiarTexto(){
+
+            let cambio = document.getElementById("textoCambiado");
+
+            cambio.textContent = "Mi nuevo texto es : Vamos si se puede";
+
+            cambio.style.color = "red";
+
+        
+
+        }
+    </script>
+
+    
+
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>Sonido</title>
+
+</head>
+
+<body>
+
+    <h1>Ingresa un numero para que suene tu alarma</h1>
+
+    <input type="number" id="ingresoSegundos">
+
+    <button onclick="ComenzarAlarma()">Dale click aqui</button>
+
+    <h1 id="texto" style="color:red">Apagado</h1>
+
+    <audio id="audioAlarma">
+
+        <source src="Audio/alarma.mp3" type="audio/mpeg">
+        Sonido no habilitado
+    </audio>
+
+    <script>
+
+        let elementoNumero = document.getElementById("ingresoSegundos");
+        let elementoTexto = document.getElementById("texto");
+        let elementoSonidoAlarma = document.getElementById("audioAlarma")
+
+
+        function ComenzarAlarma() {
+
+            setTimeout(avisoAlarma, 1000 * elementoNumero.value);
+
+        }
+
+        function avisoAlarma() {
+
+            elementoTexto.textContent = ("Encendido");
+            elementoTexto.style.color = "green";
+            elementoSonidoAlarma.play();
+
+        }
+
+
+
+
+    </script>
+
+</body>
+
+
+</html>

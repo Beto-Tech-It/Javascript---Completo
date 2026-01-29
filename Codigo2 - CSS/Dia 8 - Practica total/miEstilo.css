@@ -1,0 +1,55 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(fotos/fondo.jpg);
+    background-size: 100%;
+    color: white;
+}
+
+.datos {
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    color: black;
+
+}
+
+.fotos{
+
+    border-color: beige;
+    border-style: solid;
+    border: 3px;
+    padding:5px;
+
+}
+
+.titulo {
+    text-align: center;
+}
+
+#subtitulo {
+    text-decoration: underline;
+}
+
+#subtitulo::first-letter {
+
+    font-style: italic;
+    font-weight: bold;
+    font-size: x-large;
+
+
+}
+
+.principal:hover{
+    color:rgb(76, 0, 255)
+}
+
+.tarjetas{
+    background-color: burlywood;
+}
+.tarjetas:hover{
+    color:rgb(255, 0, 55);
+}
+
+.tarjetas a[ref]{
+    color:white
+}

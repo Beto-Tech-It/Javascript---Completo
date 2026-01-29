@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>Proyecto final</title>
+    <link rel="stylesheet" href="miEstilo.css">
+
+</head>
+
+<body onload="empezarCuentaRegresiva()">
+
+    <h2>Responde las preguntas lo mas rapido que puedas <span id="cuentaRegresiva"></span> </h2>
+
+    <p> 1.- ¿Cual es tu lugar favorito?</p>
+    <input type="text" id="respuesta1">
+    <p> 2.- ¿Cual es tu anime favorito?</p>
+    <input type="text" id="respuesta2">
+    <p> 3.- ¿Cual es tu signo zodiacal?</p>
+    <input type="text" id="respuesta3">
+    <p> 4.- ¿Cual es tu pelicula favorita?</p>
+    <input type="text" id="respuesta4">
+    <p> 5.- ¿cual es tu comida favorita?</p>
+    <input type="text" id="respuesta5">
+    <br><br>
+
+    <button onclick="finalizarConteo()">Termine</button>
+    <br><br>
+    <button onclick="reiniciarConteo()">Reinicio</button>
+
+    <audio id="audioGanador">
+        <source src="Ganador/victoria.mp3" type="audio/mpeg">
+        Sonido no habilitado
+    </audio>
+
+    <audio id="audioPerdedor">
+        <source src="Perdedor/gameover.mp3" type="audio/mpeg">
+        Sonido no habilitado
+    </audio>
+
+    <script>
+
+        let tiempoTerminado;
+        let intervaloDeTiempo;
+
+        function empezarCuentaRegresiva() {
+
+            tiempoTerminado = setTimeout(tiempoConcluido, 30000);
+            intervaloDeTiempo = setInterval(ticTac, 1000);
+
+            document.getElementById("cuentaRegresiva").textContent = 30;
+        }
+
+        function ticTac() {
+
+            let tiempo = document.getElementById("cuentaRegresiva").textContent;
+
+            document.getElementById("cuentaRegresiva").textContent = tiempo -1;
+
+        }
+
+        function tiempoConcluido() {
+
+            clearInterval(intervaloDeTiempo);
+            document.getElementById("cuentaRegresiva").textContent = 0;
+            document.getElementById("audioPerdedor").play();
+            alert("Game Over : Se acabo el tiempo, intente nuevamente");
+
+        }
+
+        function finalizarConteo() {
+
+            clearTimeout(tiempoTerminado);
+            clearInterval(intervaloDeTiempo);
+            let fecha = new Date();
+
+            let respuesta1 = document.getElementById("respuesta1").value;
+            let respuesta2 = document.getElementById("respuesta2").value;
+            let respuesta3 = document.getElementById("respuesta3").value;
+            let respuesta4 = document.getElementById("respuesta4").value;
+            let respuesta5 = document.getElementById("respuesta5").value;
+
+            let mensaje = fecha.toLocaleDateString("es-Es") + "\n" +
+                "1. " + respuesta1 + "\n" +
+                "2. " + respuesta2 + "\n" +
+                "3. " + respuesta3 + "\n" +
+                "4. " + respuesta4 + "\n" +
+                "5. " + respuesta5;
+            document.getElementById("audioGanador").play();
+            alert(mensaje);
+
+
+        }
+
+        function reiniciarConteo() {
+            location.reload();
+        }
+
+    </script>
+
+
+
+
+
+</body>
+
+
+
+</html>

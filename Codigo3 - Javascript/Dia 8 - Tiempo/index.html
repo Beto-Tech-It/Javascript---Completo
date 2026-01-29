@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>Tiempo</title>
+    <link rel="stylesheet" href="miEstilo.css">
+
+</head>
+
+<body onload="comenzarReloj()">
+
+    <input type="number" id="segundosATranscurrir">
+    <button onclick="empezarAlarma()">Dale click</button>
+    <h1 id="textoAlarma">00:00:00</h1>
+
+    <audio id="audioAlarma">
+        <source src="Audio/alarma.mp3" type="audio/mpeg">
+        sonido No Habilitado
+    </audio>
+
+    <script>
+
+        let elementoSegundos = document.getElementById("segundosATranscurrir");
+        let elementoTextoInferior = document.getElementById("textoAlarma");
+        let elementoAudio = document.getElementById("audioAlarma");
+
+        function empezarAlarma() {
+
+            setTimeout(tiempoCumplido, 1000 * elementoSegundos.value)
+        }
+
+        function tiempoCumplido() {
+
+            elementoTextoInferior.style.color = "red";
+            elementoAudio.play();
+        }
+
+        function comenzarReloj() {
+
+            setInterval(ticTac, 1000); //cada 1000 milisegundos (1 segundo) se ejecuta la funcion ticTac
+        }
+
+        function ticTac() {
+
+            let tiempoActual = new Date();
+            let hora = tiempoActual.getHours();
+            let minutos = String(tiempoActual.getMinutes()).padStart(2, "0"); //padStart agrega un 0 al inicio si el numero es menor a 10, y solo se usa en strings
+            let segundos = String(tiempoActual.getSeconds()).padStart(2, "0"); //padStart agrega un 0 al inicio si el numero es menor a 10, y solo se usa en strings
+
+            let textoHora = hora + ":" + minutos + ":" + segundos;
+
+            elementoTextoInferior.textContent = textoHora;
+
+
+        }
+
+    </script>
+
+
+
+</body>
+
+
+</html>

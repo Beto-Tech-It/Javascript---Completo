@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(71, 214, 95);
+}
+
+.principal{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:red
+}
+#informacion{
+    text-align: center;
+    font-size: 3em;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 200;
+}
+
+a[href*="edu"]{
+    background-color: rgb(197, 143, 143);
+}
+
+h1:hover{
+    color: rgb(133, 165, 18);
+}
+
+.principal::first-line{
+
+    background-color: rgb(35, 15, 209);
+}

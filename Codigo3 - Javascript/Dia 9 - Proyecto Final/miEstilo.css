@@ -1,0 +1,19 @@
+p{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 80px;
+    color: red;
+}
+
+input{
+    border-color: black;
+    font-size: x-large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 50px;
+}
+
+button{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    color:black;
+    background-color: bisque;
+}

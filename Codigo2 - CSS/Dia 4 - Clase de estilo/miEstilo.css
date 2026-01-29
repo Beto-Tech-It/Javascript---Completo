@@ -1,0 +1,17 @@
+p {
+    text-align: center;
+}
+
+
+.normal {
+    font: 100;
+    color: blue;
+}
+
+.destacado {
+
+    color: brown;
+    font-size: larger;
+    padding: 20px;
+
+}

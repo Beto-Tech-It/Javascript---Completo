@@ -1,0 +1,11 @@
+.operacion{
+    font-weight: 200;
+    color: blueviolet;
+    border-color: blue;
+    padding-left: 1em;
+}
+
+.resultado{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(224, 19, 19);
+}
