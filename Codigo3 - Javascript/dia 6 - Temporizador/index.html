@@ -1,49 +1,27 @@
-<!DOCTYPE html>
-
-<head>
-
+<!doctype html>
+<html lang="en">
+  <head>
     <title>Temporizador</title>
-
-    <link rel="stylesheet" href="miEstilo.css">
-
-</head>
-
-<body>
-
-    <h1 class="titulo">Ingresa el tiempo que vas a poner la alarma</h1>
-
-    <input type="number" id="tiempoElegido">
-
-    <button onclick="ComenzarTiempo()">Dale click</button>
-
-    <h1 style="color:red" id="textoInferior">Apagado</h1>
-
+    <link rel="stylesheet" href="miEstilo.css" />
+  </head>
+  <body>
+    <input type="number" id="ingresoNumero" />
+    <button onclick="comenzarReloj()">ejecutar</button>
+    <h1 style="color: red" id="contenidoTexto">Ahora esta apagado</h1>
 
     <script>
+      let numeroIngresado = document.getElementById("ingresoNumero");
+      let nuevoTexto = document.getElementById("contenidoTexto");
+      
+      function comenzarReloj() {
+        setTimeout(mostrarTexto, 1000 * numeroIngresado.value);
+        
+      }
 
-        let elementoSegundos = document.getElementById("tiempoElegido");
-
-        let elementotexto = document.getElementById("textoInferior");
-
-
-
-        function ComenzarTiempo() {
-
-
-
-            setTimeout(tiempoAgotado, 1000 * elementoSegundos.value); //multiplicamos por 1000 para convertir segundos a milisegundos
-        }
-
-        function tiempoAgotado() {
-
-            elementotexto.textContent = "Encendido";
-            elementotexto.style.color = "green";
-        }
-
-
+      function mostrarTexto() {
+        nuevoTexto.textContent = "Ahora esta encendido";
+        nuevoTexto.style.color = "green";
+      }
     </script>
-
-</body>
-
-
+  </body>
 </html>
