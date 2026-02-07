@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parametros</title>
+</head>
+<body>
+
+    <p>Ingrese su primer numero</p>
+    <input type ="number" id ="primerNumero">
+    <p>Ingrese su segundo numero</p>
+    <input type ="number" id ="segundoNumero">
+
+    <button onclick = "ejecutarOperacion()">operar</button>
+
+    <h1 id="contenidoTexto">Todavia no se ejecuto nada</h1>
+
+    <script>
+        function sumar(num1, num2){
+            let resultado = +num1 + +num2;
+            return resultado;
+        }
+
+        function ejecutarOperacion(){
+            
+            let numero1 = document.getElementById("primerNumero");
+            let numero2 = document.getElementById("segundoNumero");
+            let nuevoTexto = document.getElementById("contenidoTexto");
+            
+            let elementoSuma = sumar(numero1.value, numero2.value)
+
+            nuevoTexto.textContent = elementoSuma;
+        }
+
+
+    </script>
+
+
+
+    
+</body>
+</html>
